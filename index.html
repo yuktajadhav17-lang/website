@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Personal Website</h1>
+
+        <nav>
+            <button class="active-btn" onclick="showTab('about')">About</button>
+            <button onclick="showTab('feedback')">Feedback</button>
+            <button onclick="showTab('contact')">Contact</button>
+        </nav>
+    </header>
+
+
+    <section id="about" class="tab-content active">
+
+        <h2>About Me</h2>
+
+        <div class="profile">
+            <img src="photo.jpeg" alt="My Photo">
+        </div>
+
+        <div class="intro">
+            <h2>My Introduction</h2>
+
+            <p><b>Name:</b> Yukta jadhav</p>
+            <p><b>Class:</b> Diploma Student</p>
+            <p><b>Course:</b> Electronics</p>
+            <p><b>Year:</b> Second Year</p>
+            <p>
+                <b>Hobbies:</b>
+                Listening to music, learning new things,
+                travelling and spending time with friends.
+            </p>
+            <p>
+
+
+    </section>
+
+
+    <section id="feedback" class="tab-content">
+
+        <div class="feedback-box">
+            <h2>Feedback</h2>
+            <p>I would love to know what you think about my website. Please give your valuable feedback below.</p>
+
+            <form action="  " method="POST">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="feedback-msg">Your Feedback:</label>
+                    <textarea id="feedback-msg" name="feedback" placeholder="Write your feedback here..." required></textarea>
+                </div>
+
+                <button type="submit">Submit Feedback</button>
+            </form>
+        </div>
+
+    </section>
+
+
+    <section id="contact" class="tab-content">
+
+        <h2>Contact Me</h2>
+
+        <div class="contact-box">
+            <p><b>Name:</b> Yukta Jadhav</p>
+            <p><b>Course:</b> Diploma in Electronics, Second Year</p>
+            <p><b>Contact:</b> 9664713107</p>
+        </div>
+
+    </section>
+
+
+    <footer>
+        <p>© 2026 My Personal Website</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
